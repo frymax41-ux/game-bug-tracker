@@ -1,1 +1,80 @@
-
+[
+  {
+    "id": "57a088f1-e6cb-4d8f-8684-b55910ffd8a1",
+    "title": "Провал сквозь карту",
+    "description": "Персонаж проваливается под геометрию после рывка.",
+    "authorName": "QA Team",
+    "game": "Neon Arena",
+    "platform": "PC",
+    "build": "1.4.2",
+    "steps": "Запустить игру, открыть указанный экран и повторить действие.",
+    "createdAt": "2026-11-30T11:15:23.444978+00:00",
+    "status": "New",
+    "priority": "Critical"
+  },
+  {
+    "id": "5ece0ada-9117-4ad3-b7a6-6303e850425b",
+    "title": "Пропадает звук выстрела",
+    "description": "Звук отсутствует после смены оружия.",
+    "authorName": "QA Team",
+    "game": "Neon Arena",
+    "platform": "PC",
+    "build": "1.4.2",
+    "steps": "Запустить игру, открыть указанный экран и повторить действие.",
+    "createdAt": "2026-11-30T11:15:23.445025+00:00",
+    "status": "InProgress",
+    "priority": "High"
+  },
+  {
+    "id": "8e882d6c-f01a-4007-81b6-46adc2194f61",
+    "title": "Зависание экрана результатов",
+    "description": "После матча экран не закрывается.",
+    "authorName": "QA Team",
+    "game": "Rift Protocol",
+    "platform": "PS5",
+    "build": "1.4.2",
+    "steps": "Запустить игру, открыть указанный экран и повторить действие.",
+    "createdAt": "2026-11-30T11:15:23.445032+00:00",
+    "status": "InProgress",
+    "priority": "Critical"
+  },
+  {
+    "id": "176962c0-04dd-4d21-ae0e-0f63e1b1ad38",
+    "title": "Неверная иконка награды",
+    "description": "Иконка не соответствует полученному предмету.",
+    "authorName": "QA Team",
+    "game": "Rift Protocol",
+    "platform": "PC",
+    "build": "1.4.2",
+    "steps": "Запустить игру, открыть указанный экран и повторить действие.",
+    "createdAt": "2026-11-30T11:15:23.445037+00:00",
+    "status": "Done",
+    "priority": "Low"
+  },
+  {
+    "id": "206cc4b4-d792-4616-9854-b95f87151a41",
+    "title": "Смещение текста в меню",
+    "description": "При русском языке заголовок выходит за границы.",
+    "authorName": "QA Team",
+    "game": "Pixel Strike",
+    "platform": "Xbox",
+    "build": "1.4.2",
+    "steps": "Запустить игру, открыть указанный экран и повторить действие.",
+    "createdAt": "2026-11-30T11:15:23.445041+00:00",
+    "status": "New",
+    "priority": "Normal"
+  },
+  {
+    "id": "19ab9e92-fa68-48ac-bdb8-c462fa5bd7bf",
+    "title": "Мерцание текстуры",
+    "description": "Текстура стены мерцает при движении камеры.",
+    "authorName": "QA Team",
+    "game": "Pixel Strike",
+    "platform": "PC",
+    "build": "1.4.2",
+    "steps": "Запустить игру, открыть указанный экран и повторить действие.",
+    "createdAt": "2026-11-30T11:15:23.445045+00:00",
+    "status": "Done",
+    "priority": "Normal"
+  }
+]
